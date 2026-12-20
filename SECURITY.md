@@ -1,6 +1,6 @@
 # Security policy
 
-Pairly holds access to people's WhatsApp accounts. We take security reports
+Duet holds access to people's WhatsApp accounts. We take security reports
 seriously.
 
 ## Reporting a vulnerability
@@ -20,4 +20,4 @@ Only the latest release gets security fixes.
 In scope: the app, the native engine wrapper, the build and release pipeline.
 
 Out of scope: WhatsApp's own servers and protocol, and issues in upstream
-libraries (report those upstream; tell us too if Pairly is affected).
+libraries (report those upstream; tell us too if Duet is affected).

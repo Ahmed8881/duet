@@ -1,8 +1,8 @@
-# Pairly
+# Duet
 
 > Use your WhatsApp account on a second phone.
 
-WhatsApp lets you link a laptop, but not a second phone. Pairly is a free,
+WhatsApp lets you link a laptop, but not a second phone. Duet is a free,
 open-source mobile app that links to your WhatsApp account as a
 **companion device**, the same way WhatsApp Web does, but as a real native app
 built with React Native.
@@ -30,7 +30,7 @@ built with React Native.
          │ scan QR / enter pairing code                 │ end-to-end encrypted
          ▼                                              │
  ┌───────────────────────────────────────────────────────┴───┐
- │ Pairly (second phone)                                      │
+ │ Duet (second phone)                                      │
  │  React Native UI ─► native protocol engine ─► SQLite store │
  └────────────────────────────────────────────────────────────┘
 ```
@@ -61,7 +61,7 @@ Bug reports, ideas and pull requests are welcome. Read
 
 ## Disclaimer
 
-Pairly is an independent project. It is **not affiliated with, endorsed by or
+Duet is an independent project. It is **not affiliated with, endorsed by or
 connected to WhatsApp or Meta**. "WhatsApp" is a trademark of its owner.
 Using unofficial clients may violate WhatsApp's Terms of Service and can lead
 to account restrictions. Use it at your own risk.
