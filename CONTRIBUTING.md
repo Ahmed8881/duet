@@ -4,9 +4,9 @@ Thanks for helping. A few rules keep the project healthy.
 
 ## Before you start
 
-- Read the [plan](docs/plan/00-overview.md) and [architecture](docs/ARCHITECTURE.md).
+- Read the [architecture](docs/ARCHITECTURE.md) and the roadmap in the README.
 - For anything bigger than a small fix, open an issue first so we agree on the approach.
-- **Do not copy code from Wupp or any other project whose license isn't MIT-compatible.** Ideas are fine; code is not.
+- **Do not copy code from projects whose license isn't MIT-compatible.** Ideas are fine; code is not.
 
 ## Commits
 
@@ -15,7 +15,7 @@ Small, focused commits in [Conventional Commits](https://www.conventionalcommits
 ```
 feat(chat): add swipe-to-reply
 fix(conn): reconnect immediately on network change
-docs(plan): mark phase 2 tasks done
+docs: explain pairing-code flow
 ```
 
 One logical change per commit. Refactors and behaviour changes go in separate commits.
@@ -26,7 +26,6 @@ One logical change per commit. Refactors and behaviour changes go in separate co
 - CI must pass: lint, typecheck, tests.
 - New logic comes with a test.
 - UI changes include a screenshot or short screen recording.
-- Tick off the matching task in the phase doc.
 
 ## Reporting bugs
 
