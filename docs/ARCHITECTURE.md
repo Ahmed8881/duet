@@ -1,7 +1,7 @@
 # Architecture
 
-This is the target design. Phases fill it in; anything not built yet is
-marked *(planned)* in the phase docs, not here.
+This is the target design. Parts of it are not built yet; see the roadmap
+in the README.
 
 ## Layers
 
@@ -119,7 +119,6 @@ modules/
   engine/               Rust crate + uniffi bindings (Expo module)
   connection-service/   Android foreground service (Kotlin, Expo module)
 docs/
-  plan/                 phase plans
   decisions/            ADRs
 .github/                CI, issue templates
 ```
