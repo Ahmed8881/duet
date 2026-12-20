@@ -33,3 +33,8 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 *.log
+
+# AI assistant files
+.claude/
+CLAUDE.md
+AGENTS.md
